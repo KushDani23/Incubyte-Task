@@ -1,0 +1,12 @@
+node_modules/
+dist/
+build/
+coverage/
+*.db
+*.db-shm
+*.db-wal
+.env
+*.bundle
+Event Ticket Booking System Incubyte Assessment.pdf
+.DS_Store
+Thumbs.db
