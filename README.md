@@ -4,7 +4,7 @@ A full-stack **Event Ticket Booking System** built with **Test-Driven Developmen
 
 ## Overview
 
-EventHub enables users to discover upcoming events, search and filter by multiple criteria, book tickets with real-time seat availability, and manage or cancel their bookings. Administrators can create, update, and delete events as well as add additional seats.
+EventHub enables users to discover upcoming events, search and filter by multiple criteria, book tickets (1–20 per booking via a `−`/`+` stepper) with real-time seat availability, and manage or cancel their bookings. Administrators can create, update, and delete events as well as add additional seats. The UI supports both **Light** and **Dark** themes via a header toggle.
 
 ### Tech Stack
 - **Backend:** Node.js, TypeScript, Express, SQLite (`better-sqlite3` file-backed database), JWT (`jsonwebtoken`), `bcryptjs`
@@ -103,7 +103,7 @@ Frontend production build (`cd frontend && npm run build`):
 ### How I Used AI
 - **Planning & Architecture:** Structured the kata into 4 incremental phases and designed a SOLID layered backend (Repositories, Services, Controllers, Routes) with atomic SQLite transactions.
 - **Test-Driven Development:** Drafted failing integration tests first (`tests/auth.test.ts`, `tests/events.test.ts`, `tests/bookings.test.ts`) for each Red-Green-Refactor cycle before implementing the corresponding backend modules.
-- **Frontend Implementation:** Built the responsive React + Tailwind CSS SPA (`AuthView`, `SearchFilterBar`, `EventCard`, `MyBookingsView`, `AdminEventModal`) and API client.
+- **Frontend Implementation:** Built the responsive React + Tailwind CSS SPA (`AuthView`, `SearchFilterBar`, `EventCard` with `−`/`+` ticket stepper, `MyBookingsView` with high-contrast ticket/total badges, `AdminEventModal`, and Light/Dark theme support) and API client.
 - **Verification:** Diagnosed a `typescript@7` / `ts-jest` compatibility issue (pinned `typescript@^5.8.3` in backend) and a missing `vite-env.d.ts` type reference in the frontend, then verified live E2E flows with headless browser screenshots.
 
 ### Reflection on Workflow Impact
